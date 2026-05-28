@@ -1,0 +1,75 @@
+2026-05-28 19:21:03,044 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy
+2026-05-28 19:21:03,358 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (2)
+2026-05-28 19:21:03,455 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (3)
+2026-05-28 19:21:03,547 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (4)
+2026-05-28 19:21:03,630 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (5)
+2026-05-28 19:21:03,631 - Total deleted files : 5
+2026-05-28 19:21:08,081 - Mail sent successfully
+2026-05-28 19:21:18,231 - Total deleted files : 0
+2026-05-28 19:21:22,257 - Mail sent successfully
+2026-05-28 19:22:22,281 - Total deleted files : 0
+2026-05-28 19:22:26,288 - Mail sent successfully
+2026-05-28 19:23:26,434 - Deleted file : Marvellous\Shailesh - Copy
+2026-05-28 19:23:26,507 - Deleted file : Marvellous\Shailesh - Copy (2)
+2026-05-28 19:23:26,584 - Deleted file : Marvellous\Shailesh - Copy (3)
+2026-05-28 19:23:26,660 - Deleted file : Marvellous\Shailesh - Copy (4)
+2026-05-28 19:23:26,735 - Deleted file : Marvellous\Shailesh - Copy (5)
+2026-05-28 19:23:26,814 - Deleted file : Marvellous\Shailesh - Copy (6)
+2026-05-28 19:23:26,889 - Deleted file : Marvellous\Shailesh - Copy (7)
+2026-05-28 19:23:26,967 - Deleted file : Marvellous\Shailesh - Copy (8)
+2026-05-28 19:23:27,043 - Deleted file : Marvellous\Shailesh - Copy (9)
+2026-05-28 19:23:27,043 - Total deleted files : 9
+2026-05-28 19:23:31,210 - Mail sent successfully
+2026-05-28 20:00:51,935 - Total deleted files : 0
+2026-05-28 20:01:51,957 - Total deleted files : 0
+2026-05-28 20:02:51,979 - Total deleted files : 0
+2026-05-28 20:04:36,149 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy
+2026-05-28 20:04:36,152 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (10)
+2026-05-28 20:04:36,153 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (11)
+2026-05-28 20:04:36,154 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (12)
+2026-05-28 20:04:36,154 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (2)
+2026-05-28 20:04:36,155 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (3)
+2026-05-28 20:04:36,156 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (4)
+2026-05-28 20:04:36,156 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (5)
+2026-05-28 20:04:36,157 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (6)
+2026-05-28 20:04:36,158 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (7)
+2026-05-28 20:04:36,158 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (8)
+2026-05-28 20:04:36,159 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (9)
+2026-05-28 20:04:36,159 - Total deleted files : 12
+2026-05-28 20:04:40,800 - Mail sent successfully
+2026-05-28 20:10:20,725 - Deleted file : Marvellous\Shailesh - Copy
+2026-05-28 20:10:20,727 - Deleted file : Marvellous\Shailesh - Copy (2)
+2026-05-28 20:10:20,727 - Deleted file : Marvellous\Shailesh - Copy (3)
+2026-05-28 20:10:20,728 - Deleted file : Marvellous\Shailesh - Copy (4)
+2026-05-28 20:10:20,728 - Total deleted files : 4
+2026-05-28 20:11:20,750 - Total deleted files : 0
+2026-05-28 20:12:31,078 - Total deleted files : 0
+2026-05-28 20:12:35,214 - Mail sent successfully
+2026-05-28 20:13:19,816 - Deleted file : Marvellous\Shailesh - Copy
+2026-05-28 20:13:19,817 - Deleted file : Marvellous\Shailesh - Copy (2)
+2026-05-28 20:13:19,818 - Deleted file : Marvellous\Shailesh - Copy (3)
+2026-05-28 20:13:19,819 - Deleted file : Marvellous\Shailesh - Copy (4)
+2026-05-28 20:13:19,819 - Deleted file : Marvellous\Shailesh - Copy (5)
+2026-05-28 20:13:19,821 - Deleted file : Marvellous\Shailesh - Copy (6)
+2026-05-28 20:13:19,821 - Total deleted files : 6
+2026-05-28 20:14:19,842 - Total deleted files : 0
+2026-05-28 20:15:19,864 - Total deleted files : 0
+2026-05-28 20:16:19,887 - Total deleted files : 0
+2026-05-28 20:17:19,912 - Deleted file : Marvellous\Shailesh - Copy
+2026-05-28 20:17:19,912 - Deleted file : Marvellous\Shailesh - Copy (2)
+2026-05-28 20:17:19,913 - Deleted file : Marvellous\Shailesh - Copy (3)
+2026-05-28 20:17:19,913 - Total deleted files : 3
+2026-05-28 20:18:19,936 - Total deleted files : 0
+2026-05-28 20:19:39,675 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy
+2026-05-28 20:19:39,677 - Deleted file : C:\Users\Acer\OneDrive\Desktop\Duplicate File Cleaner & Log Automation\Marvellous\Shailesh - Copy (2)
+2026-05-28 20:19:39,677 - Total deleted files : 2
+2026-05-28 20:19:44,083 - Mail sent successfully
+2026-05-28 20:19:44,560 - Total deleted files : 0
+2026-05-28 20:19:48,959 - Mail sent successfully
+2026-05-28 20:20:48,983 - Total deleted files : 0
+2026-05-28 20:20:52,960 - Mail sent successfully
+2026-05-28 20:21:52,983 - Deleted file : Marvellous\Shailesh - Copy
+2026-05-28 20:21:52,984 - Deleted file : Marvellous\Shailesh - Copy (2)
+2026-05-28 20:21:52,984 - Deleted file : Marvellous\Shailesh - Copy (3)
+2026-05-28 20:21:52,985 - Total deleted files : 3
+2026-05-28 20:21:57,219 - Mail sent successfully
